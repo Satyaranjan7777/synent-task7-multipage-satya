@@ -312,3 +312,133 @@ img {
 .cta-text p {
   color: #cbd5e1;
 }
+
+/* Shared Page Banner */
+.page-banner {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+  color: var(--white);
+  padding: 4rem 0;
+  text-align: center;
+}
+
+.page-banner h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.page-banner p {
+  color: #e2e8f0;
+  font-size: 1.05rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* About Page */
+.story-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.story-content h2 {
+  font-size: 2rem;
+  color: var(--primary);
+  margin-bottom: 1rem;
+}
+
+.story-content p {
+  color: var(--muted);
+  margin-bottom: 1rem;
+}
+
+.story-visual {
+  background: linear-gradient(135deg, var(--primary) 0%, #1e293b 100%);
+  color: var(--white);
+  border-radius: var(--radius);
+  padding: 2.5rem;
+  text-align: center;
+  box-shadow: var(--shadow);
+}
+
+.story-badge {
+  font-size: 2.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.story-visual h3 {
+  font-size: 1.35rem;
+  margin-bottom: 0.5rem;
+}
+
+.story-visual p {
+  color: #cbd5e1;
+  font-size: 0.95rem;
+}
+
+.section-alt {
+  background-color: #f1f5f9;
+}
+
+.two-col-grid {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.two-col-grid .card h3 {
+  font-size: 1.35rem;
+  color: var(--primary);
+  margin-bottom: 0.75rem;
+}
+
+.two-col-grid .card p {
+  color: var(--muted);
+}
+
+.values-grid {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.value-card {
+  text-align: center;
+}
+
+.value-icon {
+  font-size: 1.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.value-card h3 {
+  font-size: 1.1rem;
+  color: var(--primary);
+  margin-bottom: 0.5rem;
+}
+
+.value-card p {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+/* Services Page */
+.services-grid {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.service-card {
+  text-align: left;
+}
+
+.service-icon {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.service-card h3 {
+  font-size: 1.2rem;
+  color: var(--primary);
+  margin-bottom: 0.5rem;
+}
+
+.service-card p {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
