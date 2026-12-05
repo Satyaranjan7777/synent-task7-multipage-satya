@@ -524,3 +524,165 @@ img {
   font-weight: 500;
   font-size: 0.95rem;
 }
+
+/* Responsive & Overflow Safety */
+html,
+body {
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+}
+
+/* Tablet Breakpoint (max-width: 992px) */
+@media (max-width: 992px) {
+  .section {
+    padding: 3.25rem 0;
+  }
+
+  .hero {
+    padding: 4.5rem 0;
+  }
+
+  .hero-content h1 {
+    font-size: 2.25rem;
+  }
+
+  .page-banner {
+    padding: 3.25rem 0;
+  }
+
+  .page-banner h1 {
+    font-size: 2.15rem;
+  }
+
+  .features-grid,
+  .services-grid,
+  .values-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .story-grid {
+    gap: 2rem;
+  }
+
+  .cta-banner {
+    padding: 2.5rem 2rem;
+  }
+}
+
+/* Mobile Breakpoint (max-width: 768px) */
+@media (max-width: 768px) {
+  .nav-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: var(--white);
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    padding: 0.75rem 1.5rem 1.25rem;
+    box-shadow: 0 8px 16px rgba(15, 23, 42, 0.1);
+    border-top: 1px solid #e2e8f0;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-links li {
+    width: 100%;
+  }
+
+  .nav-links a {
+    display: block;
+    padding: 0.65rem 0;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+    max-width: 260px;
+  }
+
+  .features-grid,
+  .services-grid,
+  .values-grid,
+  .two-col-grid,
+  .story-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cta-banner {
+    flex-direction: column;
+    text-align: center;
+    padding: 2.25rem 1.5rem;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+/* Small Mobile Breakpoint (max-width: 480px) */
+@media (max-width: 480px) {
+  .container {
+    padding: 0 1rem;
+  }
+
+  .section {
+    padding: 2.5rem 0;
+  }
+
+  .hero {
+    padding: 3.5rem 0;
+  }
+
+  .hero-content h1 {
+    font-size: 1.85rem;
+  }
+
+  .hero-content p {
+    font-size: 1rem;
+  }
+
+  .page-banner {
+    padding: 2.5rem 0;
+  }
+
+  .page-banner h1 {
+    font-size: 1.8rem;
+  }
+
+  .section-header h2,
+  .story-content h2 {
+    font-size: 1.6rem;
+  }
+
+  .cta-text h2 {
+    font-size: 1.45rem;
+  }
+
+  .card {
+    padding: 1.25rem;
+  }
+}
