@@ -47,10 +47,10 @@ synent-task7-multipage-satya/
 
 ## Screenshots
 
-- **Home Page (`index.html`)**: `assets/images/screenshot-home.png` *(placeholder)*
-- **About Page (`about.html`)**: `assets/images/screenshot-about.png` *(placeholder)*
-- **Services Page (`services.html`)**: `assets/images/screenshot-services.png` *(placeholder)*
-- **Contact Page (`contact.html`)**: `assets/images/screenshot-contact.png` *(placeholder)*
+- **Home Page (`index.html`)**: `assets/images/homepage.png` *(placeholder)*
+- **About Page (`about.html`)**: `assets/images/aboutpage.png` *(placeholder)*
+- **Services Page (`services.html`)**: `assets/images/servicepage.png` *(placeholder)*
+- **Contact Page (`contact.html`)**: `assets/images/contactpage.png` *(placeholder)*
 
 ## Live Demo
 
