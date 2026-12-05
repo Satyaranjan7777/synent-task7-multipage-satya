@@ -54,8 +54,7 @@ synent-task7-multipage-satya/
 
 ## Live Demo
 
-- *Live demo URL placeholder (e.g., GitHub Pages / Netlify deployment link)*
-
+- *Live demo URL: https://synent-task7-multipage-satya.vercel.app
 ## Author
 
 - **Satya** — Synent Technologies Web Development Internship (Task 7)
